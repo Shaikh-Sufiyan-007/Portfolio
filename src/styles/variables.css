@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+
+:root {
+  --ink: #080A0F;
+  --charcoal: #0D1018;
+  --graphite: #151A26;
+  --graphite-soft: #20283A;
+  --ivory: #E9E9E4;
+  --ivory-muted: #858991;
+  --gold: #536DFF;
+  --bronze: #A5A5A5;
+  --amber: #D6FF3F;
+  --electric-blue: #536DFF;
+  --electric-blue-soft: #8294FF;
+  --liquid-silver: #A5A5A5;
+  --soft-bone: #E9E9E4;
+  --muted-grey: #858991;
+  --acid-lime: #D6FF3F;
+  --line: rgba(83, 109, 255, 0.28);
+  --line-soft: rgba(233, 233, 228, 0.1);
+  --display: 'Playfair Display', Georgia, serif;
+  --sans: 'Manrope', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --section-width: 1360px;
+}

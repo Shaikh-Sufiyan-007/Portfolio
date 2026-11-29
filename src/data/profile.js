@@ -1,0 +1,16 @@
+export const profile = {
+  name: 'Shaikh Sufiyan Ali',
+  firstName: 'Sufiyan',
+  lastName: 'Shaikh',
+  role: 'Full Stack Developer / Creative Technologist',
+  statement: 'Building meaningful digital experiences through code, creativity and technology.',
+  status: 'Open to thoughtful collaborations',
+  monogram: 'S/',
+  about: "I'm a developer who enjoys turning complex ideas into meaningful digital experiences.",
+  education: 'BCA Graduate',
+  college: 'GH Raisoni College of Engineering and Business Management, Jalgaon',
+  cgpa: '8.45 / 10',
+  focus: 'Full Stack Development',
+  interests: ['Generative AI', 'Modern web technologies', 'Interactive experiences'],
+  contactNote: 'The form is ready for a delivery provider when one is configured.',
+}

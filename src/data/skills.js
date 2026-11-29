@@ -1,0 +1,67 @@
+export const skillGroups = [
+  {
+    id: 'frontend',
+    label: '01 / Frontend',
+    title: 'Interfaces with intent',
+    description: 'Responsive, expressive interfaces built around clarity, rhythm and useful motion.',
+    items: [
+      { name: 'JavaScript ES6+', note: 'Modern language features and browser fundamentals.' },
+      { name: 'React.js', note: 'Component systems for interactive product experiences.' },
+      { name: 'HTML5', note: 'Semantic structure that keeps content understandable.' },
+      { name: 'CSS3', note: 'Responsive visual systems, layout and motion.' },
+      { name: 'Tailwind CSS', note: 'Composable styling when speed and consistency matter.' },
+      { name: 'Bootstrap', note: 'Reliable responsive foundations for product interfaces.' },
+      { name: 'Material UI', note: 'Accessible application patterns and components.' },
+    ],
+  },
+  {
+    id: 'backend',
+    label: '02 / Backend',
+    title: 'Systems that hold together',
+    description: 'Practical APIs and server-side structure that keep products dependable.',
+    items: [
+      { name: 'Node.js', note: 'Event-driven services and JavaScript across the stack.' },
+      { name: 'Express.js', note: 'Focused routing and middleware for APIs.' },
+      { name: 'Java', note: 'Object-oriented application development and backend foundations.' },
+      { name: 'REST APIs', note: 'Predictable interfaces between product layers.' },
+      { name: 'JWT Authentication', note: 'Token-based identity flows for protected experiences.' },
+      { name: 'MVC Architecture', note: 'Separation of concerns that supports maintainability.' },
+    ],
+  },
+  {
+    id: 'data',
+    label: '03 / Databases',
+    title: 'Information with a shape',
+    description: 'Working knowledge of data storage, retrieval and the structure behind useful insight.',
+    items: [
+      { name: 'MongoDB', note: 'Document-oriented storage for flexible product data.' },
+      { name: 'MySQL', note: 'Relational data modeling for structured systems.' },
+      { name: 'PostgreSQL', note: 'Robust relational storage and querying.' },
+    ],
+  },
+  {
+    id: 'tools',
+    label: '04 / Tools & tech',
+    title: 'The working toolkit',
+    description: 'Tools that make building, testing and explaining software more deliberate.',
+    items: [
+      { name: 'Git', note: 'Version control for safe, inspectable progress.' },
+      { name: 'GitHub', note: 'Collaboration and project history.' },
+      { name: 'Postman', note: 'API exploration and request validation.' },
+      { name: 'Docker', note: 'Repeatable environments for development and delivery.' },
+      { name: 'Recharts', note: 'Data visualization that makes activity readable.' },
+    ],
+  },
+  {
+    id: 'other',
+    label: '05 / Other knowledge',
+    title: 'Beyond the obvious',
+    description: 'Curiosity areas that influence how I learn, design and solve problems.',
+    items: [
+      { name: 'Data Structures & Algorithms', note: 'Reasoning about efficient solutions and trade-offs.' },
+      { name: 'Responsive Web Design', note: 'Designing for real contexts, not one ideal screen.' },
+      { name: 'Generative AI', note: 'Exploring creative and practical applications of AI.' },
+      { name: 'RAG fundamentals', note: 'Grounding language-model experiences in useful context.' },
+    ],
+  },
+]
